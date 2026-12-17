@@ -1,3 +1,16 @@
-# https://www.robotstxt.org/robotstxt.html
 User-agent: *
-Disallow:
+Allow: /$
+Allow: /visiteurs
+Allow: /avis/clients
+Disallow: /home
+Disallow: /articles
+Disallow: /magasin
+Disallow: /magasins
+Disallow: /commercials
+Disallow: /clients
+Disallow: /historiques
+Disallow: /message
+Disallow: /logout
+Disallow: /assistance
+
+Sitemap: https://merch-sentry.com/sitemap.xml

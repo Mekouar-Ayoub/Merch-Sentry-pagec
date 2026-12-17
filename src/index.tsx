@@ -63,6 +63,7 @@ import SettingMagasin from "./Views/Magasin/Setting/SettingMagasin";
 import { useState } from "react";
 import AllProduit from "./Views/Admin/HomeAdmin/AllProduit";
 import AllProduitMagasin from "./Views/Magasin/HomeMagasin/AllProduitMagasin";
+import RouteSeo from "./seo/RouteSeo";
 
 
 const root = ReactDOM.createRoot(
@@ -73,6 +74,7 @@ root.render(
 
       
     <BrowserRouter>
+    <RouteSeo/>
     <Routes>
           {/* -------------------------------- routes authentification -----------------------------*/}
     <Route path='/' index element={<LoginService/>}/>

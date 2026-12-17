@@ -14,7 +14,7 @@ const Connexion:React.FC<Utilisateure> = ({
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />	{/* My CSS */}
 
 <div>
-<title>Merchsenrty</title>
+
   <meta charSet="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <div className="limiter">
